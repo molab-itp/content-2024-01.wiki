@@ -11,3 +11,4 @@ Welcome to the content-2024-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week01)
 - Cara -- [homework repo](https://github.com/Cara-Cai/molab-2024-01-Cara)
 - Jiaqi Yi -- [Homework Repo](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi)
+- Yupu Chen -- [[Week01 Homework]](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week01)
