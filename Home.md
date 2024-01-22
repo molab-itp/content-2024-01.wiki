@@ -12,3 +12,4 @@ Welcome to the content-2024-01 wiki!
 - Cara -- [homework repo](https://github.com/Cara-Cai/molab-2024-01-Cara)
 - Jiaqi Yi -- [Homework Repo](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang)
+- Yupu Chen -- [Week01 Homework](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week01)
