@@ -9,4 +9,4 @@ Welcome to the content-2024-01 wiki!
 **Week 01 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week01)
-- Cara - [homework repo](https://github.com/Cara-Cai/molab-2024-01-Cara)
+- Cara -- [homework repo](https://github.com/Cara-Cai/molab-2024-01-Cara)
