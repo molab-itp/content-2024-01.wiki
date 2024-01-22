@@ -13,3 +13,4 @@ Welcome to the content-2024-01 wiki!
 - Jiaqi Yi -- [Homework Repo](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang)
 - Ruby Zhang -- [Week01](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week01)
+- Yupu Chen -- [Week01 Homework](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week01)
