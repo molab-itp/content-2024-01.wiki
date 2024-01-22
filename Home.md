@@ -17,3 +17,4 @@ Welcome to the content-2024-01 wiki!
 - Tamanna -- [Week1](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 - Jinlan Huang -- [Week1](https://github.com/laurenwong1207/molab-2023-01-laurenhuang/blob/main/Week1)
 - Yian -- [homework repo](https://github.com/yian6622/molab-2024-01-Yian.git)
+- Anya -- [homework](https://github.com/zhuanya28/molab-2024-01-anya/tree/7f7a2c31b01beff2f084c925f2401d8fd2c50e4b/week01)
