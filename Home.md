@@ -14,3 +14,4 @@ Welcome to the content-2024-01 wiki!
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang)
 - Ruby Zhang -- [Week01](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week01)
 - Yupu Chen -- [Week01 Homework](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week01)
+- Tamanna -- [Week1](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
