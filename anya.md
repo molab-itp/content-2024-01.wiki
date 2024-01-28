@@ -1,1 +1,1 @@
-Nothing to share yet :)
+This is the first homework repo: week01/string-pattern.playground
