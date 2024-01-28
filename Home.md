@@ -8,7 +8,7 @@ Welcome to the content-2024-01 wiki!
 
 **Week 02 Homework Links**
 
-- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week01)
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week02)
 
 ## Week 01 Homework
 
