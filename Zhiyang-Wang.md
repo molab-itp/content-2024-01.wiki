@@ -5,9 +5,13 @@ output:
 Hours spent on studying Swift --> about 4 hours
 
 Question:
-1. `func charAt(_ str: String, _ offset: Int) -> String {
+
+```
+1. func charAt(_ str: String, _ offset: Int) -> String {
     let index = str.index(str.startIndex, offsetBy: offset)
     let char = str[index]
     return String(char)
-}`
-The use of "_ variableName"
+}
+```
+
+The use of "\_ variableName"
