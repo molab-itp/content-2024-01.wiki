@@ -18,6 +18,5 @@ Welcome to the content-2024-01 wiki!
 - Jinlan Huang -- [Week1](https://github.com/laurenwong1207/molab-2023-01-laurenhuang/tree/main/Week1/Week1.playground)
 - Yian -- [homework repo](https://github.com/yian6622/molab-2024-01-Yian.git)
 - Anya -- [homework](https://github.com/zhuanya28/molab-2024-01-anya/tree/7f7a2c31b01beff2f084c925f2401d8fd2c50e4b/week01)
-- Ruiyan Sun -- [Week 1 Homework](https://github.com/ruiyansun/molab-2024-01-RuiyanSun/tree/main/week1/MyPlayground.playground)
 - Yuqi Hang --[Week1 Homework](https://github.com/yh2072/molab-2024-01-yuqihang/tree/main/Week01/Week01.playground)
 - Roy Zeng -- [Week1 Homework](https://github.com/RoyZZeng/molab-2024-01-Roy)
