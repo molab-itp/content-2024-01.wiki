@@ -8,3 +8,4 @@ Homework page for Molab 2024
    Spotify which has some new features allow multi device communication
 
  - if you have a concept for a final project write a short description 
+ - Hi
