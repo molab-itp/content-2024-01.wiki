@@ -9,4 +9,4 @@ This is Channing.
 - what is your favorite mobile app and why?
 > Fitness, I finish my ring everyday, it's just a habit.
 
-- if you have a concept for a final project write a short description
+- if you have a concept for a final project write a short description.
