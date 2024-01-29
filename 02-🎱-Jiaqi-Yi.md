@@ -6,3 +6,5 @@ what programming languages have you used? how much? Javascript:6 month; Java:3 m
 what is your favorite mobile app and why? Settings. It is safe and steady, with a lot you can discover.
 
 if you have a concept for a final project write a short description I want to discover in Apple Glasses and make something related to landscape and architecture, maybe a sightseeing app.
+
+Test: I made a change at 05:21
