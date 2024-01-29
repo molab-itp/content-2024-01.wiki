@@ -15,7 +15,7 @@ maybe game development for the final project? but not sure yet which game. there
 
 worked on the 100 days of SwiftUI, got to day 8
 
-difficulties: closure
+difficulties: closures
 
 time spent: around 8 hours
 
