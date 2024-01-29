@@ -1,4 +1,4 @@
-#Programming languages
+# Programming languages
 - C++, Python, JavaScript
 # Favorite mobile app: 
 - Spotify (Aesthetically beautiful and user friendly with clean design layouts)
