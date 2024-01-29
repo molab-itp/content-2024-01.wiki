@@ -6,3 +6,4 @@ Location app
 • Enhance social interaction 
 • Introduce gamification elements to encourage user engagement 
 • Extend location services to indoor spaces
+Hi
