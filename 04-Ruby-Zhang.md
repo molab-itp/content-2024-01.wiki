@@ -1,5 +1,5 @@
 ## Week1
-
+- Learn Swift basics
 ## Week2
 ### Programming languages
 - C++, Python, JavaScript
