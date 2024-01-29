@@ -1,5 +1,8 @@
 This is Channing.
 
+
+## Week 02
+### in class:
 - what programming languages have you used? how much?
 > Python (entry level machine learning), R (familiar with data cleaning, distribution building, and analysis), not sure if Latex count
 
