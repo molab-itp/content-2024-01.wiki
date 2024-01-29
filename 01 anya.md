@@ -1,1 +1,0 @@
-This is the first homework repo: [week01/string-pattern.playground](https://github.com/zhuanya28/molab-2024-01-anya/tree/c10aa887dc880620e6b540db047566d351b1fd40/week01/string-pattern.playground)
