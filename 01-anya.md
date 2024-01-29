@@ -9,4 +9,9 @@ time spent: around 8 hours
 Week 2
 in class:
 
+programming languages: (Java + C++ a long time ago), C, JavaScript
+
+my fav mobile app is: a game called Royal Match (don't judge me), also Get Color (where you have a bunch of liquids and then you have to mix them so that each color is in a separate glass)
+
+maybe game development? but not sure yet
 
