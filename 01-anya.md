@@ -1,4 +1,3 @@
-_This is the first homework repo: [week01/string-pattern.playground](https://github.com/zhuanya28/molab-2024-01-anya/tree/c10aa887dc880620e6b540db047566d351b1fd40/week01/string-pattern.playground)_
 
 ## Week 2
 ### in class:
@@ -10,6 +9,7 @@ my fav mobile app is: a game called Royal Match (don't judge me), also Get Color
 maybe game development for the final project? but not sure yet which game. there was also a series of apps that each had their color and different puzzles 
 
 ## Week 1
+_This is the first homework repo: [week01/string-pattern.playground](https://github.com/zhuanya28/molab-2024-01-anya/tree/c10aa887dc880620e6b540db047566d351b1fd40/week01/string-pattern.playground)_
 
 ### home:
 
