@@ -4,6 +4,7 @@
 2. My favorite mobile app is Apple Wallet. It is just so elegant. Its interface, animation, and interaction are intuitive, good-looking, and most importantly do not undermine its functions.
 3. I do not currently have a concept for final project.
 
+tryyyy
 
 ## Week 1
 
