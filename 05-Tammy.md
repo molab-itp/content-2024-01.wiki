@@ -8,5 +8,5 @@ In Class:
 3. Not sure, but maybe an app that is designed and made for antisocial people, that helps them survive parties and events. 
 
 Homework:
-I am still working on swift fundamentals, practicing and getting used to the syntax. 
-I did understand and had fun creating the ascii art playground, but I think I am littel lost and confused about the image playground. Can we go over that in class once again please.
+1. I am still working on swift fundamentals, practicing and getting used to the syntax. 
+2. I did understand and had fun creating the ascii art playground, but I think I am littel lost and confused about the image playground. Can we go over that in class once again please.
