@@ -9,3 +9,8 @@ thinking
 
 hello world
 world hello
+
+
+---update with Swift --> Functions
+1. Why lazy is used in swift? any practical example?
+
