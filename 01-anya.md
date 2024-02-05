@@ -1,5 +1,13 @@
 
 ## Week 2
+
+_This is the homework repo: [week 02](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)_
+### home:
+
+Day 14/100 of SwiftUI
+time spent: around 9 hours 
+
+Difficulties: my computer is having a very hard launching some codes. Also so far it has been quite hard understanding what the code does from the very beginning. I still have to read through it several times to grasp the meaning. 
 ### in class:
 
 did some funn stuff in VSCode! trying that again!
@@ -19,14 +27,5 @@ worked on the 100 days of SwiftUI, got to day 8
 difficulties: closures
 
 time spent: around 8 hours
-
-## Week 2
-_This is the homework repo: [week 02](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)_
-### home:
-
-Day 14/100 of SwiftUI
-time spent: around 9 hours 
-
-Difficulties: my computer is having a very hard launching some codes. Also so far it has been quite hard understanding what the code does from the very beginning. I still have to read through it several times to grasp the meaning. 
 
 
