@@ -25,7 +25,8 @@ _This is the homework repo: [week 02](https://github.com/zhuanya28/molab-2024-01
 ### home:
 
 Day 14/100 of SwiftUI
-
 time spent: around 9 hours 
+
+Difficulties: my computer is having a very hard launching some codes. Also so far it has been quite hard understanding what the code does from the very beginning. I still have to read through it several times to grasp the meaning. 
 
 
