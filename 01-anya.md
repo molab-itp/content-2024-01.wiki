@@ -20,4 +20,12 @@ difficulties: closures
 
 time spent: around 8 hours
 
+## Week 2
+
+### home:
+
+Day 14/100 of SwiftUI
+
+time spent: around 9 hours 
+
 
