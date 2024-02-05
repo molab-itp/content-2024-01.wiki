@@ -10,3 +10,17 @@ In Class:
 Homework:
 1. I am still working on swift fundamentals, practicing and getting used to the syntax. 
 2. I did understand and had fun creating the ascii art playground, but I think I am littel lost and confused about the image playground. Can we go over that in class once again please.
+
+# Week 3:-
+In Class
+1. UIGraphicsImageRender: Method to compose image together.
+2. CGRect: Places where we have to describe rectangle for Swift UI
+3. From UI image you can also access the symbols: SF Symbols from App Store
+
+4. CLOSURES:
+- Closure is the body of a function in between {} 
+- It hs $0: called a trailing closure. it can replace "x in" and then "return x = ..."
+
+5. OPTIONALS:
+- Swift way of dealing with nil
+
