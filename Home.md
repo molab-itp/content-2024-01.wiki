@@ -1,5 +1,14 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 03 Homework
+
+- your first swiftui app
+- [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/03_swiftui.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week03)
+
 ## Week 02 Homework
 
 - more ascii/UIRender art
