@@ -21,7 +21,7 @@ difficulties: closures
 time spent: around 8 hours
 
 ## Week 2
-
+_This is the homework repo: https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)_
 ### home:
 
 Day 14/100 of SwiftUI
