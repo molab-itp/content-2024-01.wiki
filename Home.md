@@ -21,6 +21,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna -- [Week2](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week02)
 - Yupu -- [Week2](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week02)
 - Anya -- [Week 2](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)
+- Channing -- [Week 2](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week02)
 
 ## Week 01 Homework
 
