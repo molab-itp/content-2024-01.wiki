@@ -8,6 +8,7 @@ Welcome to the content-2024-01 wiki!
 **Week 03 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week03)
+- Yupu Chen -- [My First Swift APP](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week03)
 
 ## Week 02 Homework
 
