@@ -2,7 +2,7 @@ Welcome to the content-2024-01 wiki!
 
 ## Week 04 Homework
 
-- your first swiftui app
+- swiftui + audio app
 - [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/04_swiftui.md#homework-week04)
 
 **Week 04 Homework Links**
