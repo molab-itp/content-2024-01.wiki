@@ -22,6 +22,7 @@ Welcome to the content-2024-01 wiki!
 - Ruby Zhang -- [Bubble](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week03)
 - Tamanna -- [Week3](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week03/Week03hw)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week3)
+- Jiaqi -- [Homework Repo](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Reader)
 
 ## Week 02 Homework
 
@@ -39,6 +40,7 @@ Welcome to the content-2024-01 wiki!
 - Channing -- [Week 2](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week02)
 - Ruby Zhang -- [Week 2](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week02)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week2)
+- Jiaqi -- [Homework Repo](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/week01~02/HackingWithSwift.playground)
 ## Week 01 Homework
 
 - work on swift fundamentals
