@@ -23,6 +23,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna -- [Week3](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week03/Week03hw)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week3)
 - Jiaqi -- [Week03 P5.js Reader](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Reader)
+- Channing -- [Week03 Homework](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week03)
 
 ## Week 02 Homework
 
