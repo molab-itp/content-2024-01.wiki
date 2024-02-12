@@ -24,3 +24,8 @@ In Class
 5. OPTIONALS:
 - Swift way of dealing with nil
 
+Homework:
+1. Started working on my first App.
+2. I watched the WWDC intro to swift video to understand Swift UI better.
+3. For the homwork app, I continued on the 10 line print tutorial to generate random images of the saem pattern when you click a button.
+
