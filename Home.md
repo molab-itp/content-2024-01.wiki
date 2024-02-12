@@ -41,7 +41,7 @@ Welcome to the content-2024-01 wiki!
 - Ruby Zhang -- [Week 2](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week02)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week2)
 - Jiaqi -- [Week02 Printing Maze](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/week01~02/HackingWithSwift.playground)
-- Yian --[homework](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week3/MyPlayground.playground)
+- Yian --[Week2](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week3/MyPlayground.playground)
 
 ## Week 01 Homework
 
