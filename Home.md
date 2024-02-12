@@ -21,12 +21,14 @@ Welcome to the content-2024-01 wiki!
 - Yian Chen -- [App Test](https://github.com/molab-itp/App-test)
 - Ruby Zhang -- [Bubble](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week03)
 - Tamanna -- [Week3](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week03/Week03hw)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week3)
 
 ## Week 02 Homework
 
 - more ascii/UIRender art
 - enter required links below
 - [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/02_swift.md#homework-week02)
+
 
 **Week 02 Homework Links**
 
@@ -36,7 +38,7 @@ Welcome to the content-2024-01 wiki!
 - Anya -- [Week 2](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)
 - Channing -- [Week 2](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week02)
 - Ruby Zhang -- [Week 2](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week02)
-
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week2)
 ## Week 01 Homework
 
 - work on swift fundamentals
