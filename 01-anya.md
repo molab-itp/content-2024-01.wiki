@@ -7,7 +7,10 @@ Day 21/100 of SwiftUI
 
 time spent: around 8 hours
 
+for the homework I was working with SF symbols and shuffle() function to generate a random column but got stuck with generating a random color.
+
 Difficulties: couldn't figure out the random generation of color :( need help
+
 
 
 ## Week 2
