@@ -1,4 +1,14 @@
 
+## Week 3
+_This is the homework repo: [week3](https://github.com/zhuanya28/molab-2024-01-anya/tree/b0c2429edc2e2a61b9deeb828906554175f8342f/week03)
+### home: 
+
+Day 21/100 of SwiftUI
+time spent: around 8 hours
+
+Difficulties: couldn't figure out the random generation of color :( need help
+
+
 ## Week 2
 
 _This is the homework repo: [week 02](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)_
