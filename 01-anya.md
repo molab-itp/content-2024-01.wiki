@@ -4,6 +4,7 @@ _This is the homework repo: [week3](https://github.com/zhuanya28/molab-2024-01-a
 ### home: 
 
 Day 21/100 of SwiftUI
+
 time spent: around 8 hours
 
 Difficulties: couldn't figure out the random generation of color :( need help
