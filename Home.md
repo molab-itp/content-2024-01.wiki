@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 05 Homework
+
+- swiftui + audio app [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/05_data.md#homework-week05)
+
+**Week 05 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week05)
+
 ## Week 04 Homework
 
 - swiftui + audio app [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/04_swiftui.md#homework-week04)
@@ -33,7 +41,6 @@ Welcome to the content-2024-01 wiki!
 - more ascii/UIRender art
 - enter required links below
 - [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/02_swift.md#homework-week02)
-
 
 **Week 02 Homework Links**
 
