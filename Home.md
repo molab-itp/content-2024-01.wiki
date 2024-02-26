@@ -2,7 +2,7 @@ Welcome to the content-2024-01 wiki!
 
 ## Week 05 Homework
 
-- swiftui + audio app [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/05_data.md#homework-week05)
+- data+storage [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/05_data.md#homework-week05)
 
 **Week 05 Homework Links**
 
