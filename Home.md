@@ -8,6 +8,7 @@ Welcome to the content-2024-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week04)
 - Yupu Chen -- [UltraCalm](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week04)
+- Tamanna -- [Carvaan](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 
 ## Week 03 Homework
 
