@@ -22,6 +22,8 @@ Welcome to the content-2024-01 wiki!
 - Yian -- [Backing Track Player](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week04/Audio)
 - Jiaqi -- [P5.js Viewer(Save Image)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Viewer%200.13)
 - Channing -- [Focused Work](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week04)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week4)
+
 
 ## Week 03 Homework
 
