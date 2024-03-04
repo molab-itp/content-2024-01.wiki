@@ -7,7 +7,7 @@ Welcome to the content-2024-01 wiki!
 **Week 05 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week05)
-- Yupu Chen -- [Week05](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Wekk05) [Final Assignment Technical](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Final%20Project)
+- Yupu Chen -- [Week05](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Wekk05) [Final Assignment Technical](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Final%20Project) - I have updated my questions in my Wiki page
 
 ## Week 04 Homework
 
