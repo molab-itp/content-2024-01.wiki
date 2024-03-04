@@ -29,3 +29,6 @@ Homework:
 2. I watched the WWDC intro to swift video to understand Swift UI better.
 3. For the homwork app, I continued on the 10 line print tutorial to generate random images of the saem pattern when you click a button.
 
+# Week 4:-
+In Class
+1. Geometry Reader - Its a closure that gets exposed toone parameter. You can get wifth and height of surface
