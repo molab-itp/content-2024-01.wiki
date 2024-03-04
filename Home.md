@@ -7,6 +7,7 @@ Welcome to the content-2024-01 wiki!
 **Week 06 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week06)
+- [Ruby](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week05)
 
 ## Week 05 Homework
 
