@@ -47,4 +47,4 @@ In Class:
 - in each category is an array of names of Items
 - To use:
 First make a .swift file and work on it
-Then make another fule that would serves as a bundle decoder
+Then make another file that would serves as a bundle decoder
