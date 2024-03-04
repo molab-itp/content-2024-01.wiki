@@ -19,6 +19,9 @@ Welcome to the content-2024-01 wiki!
 - Anya -- [Week05](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week05)
 - Jiaqi -- [P5.js Viewer(Save Live Photo-Failed)](https://github.com/Typemaster32/P5.js-Viewer)
 - Yian -- [Week05](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week05)
+- [Ruby](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week05)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week5)
+- Tamanna -- [Audio app Continued](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 
 ## Week 04 Homework
 
