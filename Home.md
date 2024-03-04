@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 06 Homework
+
+- json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week06)
+
 ## Week 05 Homework
 
 - data+storage [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/05_data.md#homework-week05)
@@ -25,7 +33,6 @@ Welcome to the content-2024-01 wiki!
 - Jiaqi -- [P5.js Viewer(Save Image)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Viewer%200.13)
 - Channing -- [Focused Work](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week04)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week4)
-
 
 ## Week 03 Homework
 
