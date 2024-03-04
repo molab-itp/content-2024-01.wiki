@@ -43,8 +43,8 @@ In Class:
 2. Adapt the code to use audioDJ, that can help navigate between songs
 3. To access camera, in build -> info. Go to very last and then click + -> then choose privacy microphone, bluetooth, camera -> put a descriptive tag.
 4. JSON -
--- There is an outer part with different categories.
--- in each category is an array of names of Items
--- To use:
+- There is an outer part with different categories.
+- in each category is an array of names of Items
+- To use:
 First make a .swift file and work on it
 Then make another fule that would serves as a bundle decoder
