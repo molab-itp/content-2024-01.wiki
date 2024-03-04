@@ -31,4 +31,6 @@ Homework:
 
 # Week 4:-
 In Class
-1. Geometry Reader - Its a closure that gets exposed toone parameter. You can get wifth and height of surface
+1. Geometry Reader - Its a closure that gets exposed to one parameter. You can get width and height of surface
+
+2. For thsi week, I am continuing to work on the music app that i made last week. Since I am not feeling well, I couldnt work on a lot of things, but tried making things better.
