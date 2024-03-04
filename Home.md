@@ -17,6 +17,7 @@ Welcome to the content-2024-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week05)
 - Yupu Chen -- [Week05](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Wekk05) [Final Assignment Technical](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Final%20Project) - I have updated my questions in my Wiki page
 - Anya -- [Week05](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week05)
+- Jiaqi -- [P5.js Viewer(Save Live Photo-Failed)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Viewer%200.13)
 
 ## Week 04 Homework
 
