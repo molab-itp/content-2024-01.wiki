@@ -1,3 +1,25 @@
+## Week 5
+_This is the homework repo: [week5](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week05/weekfive)_
+### home: 
+
+Next days of SwiftUI
+
+time spent: around 9 hours
+
+for the homework I was working on creating a study mode timer that would also have a login page. next week i am planning to integrate the animation that I had for the timer last week (the circle) as well as figuring out the design (the Navigation Stacks etc.)
+
+
+## Week 4
+_This is the homework repo: [week4](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week04/weekfour)_
+### home: 
+
+Next days of 100 days of SwiftUI 
+
+time spent: around 8 hours
+
+for the homework I created an app that has two Tabs: one with a timer with an animation, another one with the cat/dog/fish sounds.
+
+
 
 ## Week 2
 

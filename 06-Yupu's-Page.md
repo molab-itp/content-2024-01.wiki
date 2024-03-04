@@ -21,3 +21,7 @@ Total hours of learning: 7-8 hours
 1. Started SwiftUI tutorials in the 100 Days of Swift. I find the project-based learning very helpful and interesting. It not only shows me how I should approach Swift from a technical aspect, but also the anatomy of iOS apps and artistic designs. I finished the first projects and started the second one.
 
 2. For the final project, I have the idea to redesign and develop an AR app that I did with Unity before. Here's the link to the project: https://github.com/Yupu-Chen/AugGalleryFinal
+
+## Week 5
+
+1. I have started experimenting with the technical part of my final project as I plan to use ARKit (accidentally I find out a new library called RealityKit). However, I have some problems reading Apple's documentations. Even though there are alternative documentations and tutorials, Apple's is one of the most concise ones. [Documentation I am talking about](https://developer.apple.com/documentation/arkit/arkit_in_ios/environmental_analysis/placing_objects_and_handling_3d_interaction)

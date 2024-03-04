@@ -1,5 +1,42 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 06 Homework
+
+- json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
+
+**Week 06 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week06)
+
+## Week 05 Homework
+
+- data+storage [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/05_data.md#homework-week05)
+
+**Week 05 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week05)
+- Yupu Chen -- [Week05](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Wekk05) [Final Assignment Technical](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Final%20Project) - I have updated my questions in my Wiki page
+- Anya -- [Week05](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week05)
+- Jiaqi -- [P5.js Viewer(Save Live Photo-Failed)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Viewer%200.13)
+- [Ruby](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week05)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week5)
+
+## Week 04 Homework
+
+- swiftui + audio app [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/04_swiftui.md#homework-week04)
+
+**Week 04 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week04)
+- Yupu Chen -- [UltraCalm](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week04)
+- Tamanna -- [Carvaan](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
+- Anya -- [Timer & Animal Sounds](https://github.com/zhuanya28/molab-2024-01-anya/tree/0a402068c1297e9eac9ef3341d1ebb48eed28d17/week04/weekfour)
+- Ruby -- [Timer & Player](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week04/Test)
+- Yian -- [Backing Track Player](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week04/Audio)
+- Jiaqi -- [P5.js Viewer(Save Image)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Viewer%200.13)
+- Channing -- [Focused Work](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week04)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week4)
+
 ## Week 03 Homework
 
 - your first swiftui app
@@ -9,7 +46,13 @@ Welcome to the content-2024-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week03)
 - Yupu Chen -- [My First Swift APP](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week03)
-- Anya -- [My failed project](https://github.com/zhuanya28/molab-2024-01-anya/tree/b0c2429edc2e2a61b9deeb828906554175f8342f/week03)
+- Anya -- [My failed project(not anymore)](https://github.com/zhuanya28/molab-2024-01-anya/tree/b0c2429edc2e2a61b9deeb828906554175f8342f/week03)
+- Yian Chen -- [App Test](https://github.com/molab-itp/App-test)
+- Ruby Zhang -- [Bubble](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week03)
+- Tamanna -- [Week3](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week03/Week03hw)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week3)
+- Jiaqi -- [Week03 P5.js Reader](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/P5.js%20Reader)
+- Channing -- [Week03 Homework](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week03)
 
 ## Week 02 Homework
 
@@ -24,6 +67,10 @@ Welcome to the content-2024-01 wiki!
 - Yupu -- [Week2](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week02)
 - Anya -- [Week 2](https://github.com/zhuanya28/molab-2024-01-anya/tree/2d188893ccdf26258c6e6b3edd2848b626a1556b/week02)
 - Channing -- [Week 2](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/Week02)
+- Ruby Zhang -- [Week 2](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week02)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week2)
+- Jiaqi -- [Week02 Printing Maze](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi/tree/main/week01~02/HackingWithSwift.playground)
+- Yian --[Week2](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week3/MyPlayground.playground)
 
 ## Week 01 Homework
 
