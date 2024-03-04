@@ -8,7 +8,7 @@ time spent: around 9 hours
 
 for the homework I was working on creating a study mode timer that would also have a login page. next week i am planning to integrate the animation that I had for the timer last week (the circle) as well as figuring out the design (the Navigation Stacks etc.)
 
-## Week 5
+## Week 4
 _This is the homework repo: [week5](https://github.com/zhuanya28/molab-2024-01-anya/tree/b0c2429edc2e2a61b9deeb828906554175f8342f/week05)_
 ### home: 
 
