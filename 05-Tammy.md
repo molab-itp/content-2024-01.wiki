@@ -30,6 +30,21 @@ Homework:
 3. For the homwork app, I continued on the 10 line print tutorial to generate random images of the saem pattern when you click a button.
 
 # Week 4:-
-In Class
+In Class:
 1. Geometry Reader - Its a closure that gets exposed to one parameter. You can get width and height of surface
-2. For thsi week, I am continuing to work on the music app that i made last week. Since I am not feeling well, I couldnt work on a lot of things, but tried making things better.
+
+Homework:
+1. For thsi week, I am continuing to work on the music app that i made last week. Since I am not feeling well, I couldnt work on a lot of things, but tried making things better.
+
+
+# Week 5:-
+In Class:
+1. Song managemnt goes into observable object to change the song. 
+2. Adapt the code to use audioDJ, that can help navigate between songs
+3. To access camera, in build -> info. Go to very last and then click + -> then choose privacy microphone, bluetooth, camera -> put a descriptive tag.
+4. JSON -
+-- There is an outer part with different categories.
+-- in each category is an array of names of Items
+-- To use:
+First make a .swift file and work on it
+Then make another fule that would serves as a bundle decoder
