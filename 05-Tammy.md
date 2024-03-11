@@ -48,3 +48,8 @@ In Class:
 - To use:
 First make a .swift file and work on it
 Then make another file that would serves as a bundle decoder
+
+# Week 6:
+In Class:
+1. To make the coded view easy to read: Introduce a variable called and add someView to it and put the code for that in there. Then add that view to the main content code
+2. If it has a dependancy on anothjer variable, then pass the data using a function. Example func timeBarView (geo : GeometryProxy) -> some View
