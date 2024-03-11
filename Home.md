@@ -7,7 +7,6 @@ Welcome to the content-2024-01 wiki!
 **Week 07 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
-- Anya -- [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/d8ab6e98395abf7dd84c4c295b6808d193f340ef/week06/week06)
 
 ## Week 06 Homework
 
@@ -21,6 +20,7 @@ Welcome to the content-2024-01 wiki!
 - Ruby -- [Recorder](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week06)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week6)
 - Tamanna -- [Week 06](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
+- Anya -- [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/d8ab6e98395abf7dd84c4c295b6808d193f340ef/week06/week06)
 
 ## Week 05 Homework
 
