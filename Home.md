@@ -17,7 +17,7 @@ Welcome to the content-2024-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week06)
 - Yupu Chen -- [UltraCalm with Preset](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week06)
 - Jiaqi -- [P5.js Viewer 0.13 (Go to the Artist)](https://github.com/Typemaster32/P5.js-Viewer/tree/main)
-- Tamanna -- [Image Downlaod](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
+- Ruby -- [Recorder](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week06)
 
 ## Week 05 Homework
 
