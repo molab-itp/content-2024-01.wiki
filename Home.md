@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 07 Homework
+
+- photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/07_photo.md#homework-week07)
+
+**Week 07 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
+
 ## Week 06 Homework
 
 - json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
@@ -7,6 +15,13 @@ Welcome to the content-2024-01 wiki!
 **Week 06 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week06)
+- Yupu Chen -- [UltraCalm with Preset](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week06)
+- Jiaqi -- [P5.js Viewer 0.13 (Go to the Artist)](https://github.com/Typemaster32/P5.js-Viewer/tree/main)
+- Ruby -- [Recorder](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week06)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week6)
+- Tamanna -- [Week 06](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
+- Anya -- [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/d8ab6e98395abf7dd84c4c295b6808d193f340ef/week06/week06)
+- Yian -- [Week06](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week06/Audio)
 
 ## Week 05 Homework
 
