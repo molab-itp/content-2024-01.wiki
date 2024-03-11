@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 07 Homework
+
+- photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/07_photo.md#homework-week07)
+
+**Week 07 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
+
 ## Week 06 Homework
 
 - json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
