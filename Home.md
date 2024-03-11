@@ -19,6 +19,7 @@ Welcome to the content-2024-01 wiki!
 - Jiaqi -- [P5.js Viewer 0.13 (Go to the Artist)](https://github.com/Typemaster32/P5.js-Viewer/tree/main)
 - Ruby -- [Recorder](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Week06)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week6)
+- Tamanna -- [Week 06](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 
 ## Week 05 Homework
 
