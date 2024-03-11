@@ -21,6 +21,7 @@ Welcome to the content-2024-01 wiki!
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week6)
 - Tamanna -- [Week 06](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 - Anya -- [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/d8ab6e98395abf7dd84c4c295b6808d193f340ef/week06/week06)
+- Yian -- [Week06](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week06/Audio)
 
 ## Week 05 Homework
 
