@@ -6,7 +6,7 @@ Next days of SwiftUI
 
 time spent: around 8-9 hours
 
-for the homework I was working on integrating the Router into the existing Study Mode app as well as finally adding the song animation. I also added a page that uses JSON to randomly generate an encouraging quote depending on the category. I had difficulties integrating the LogIn page, but asked about it in class & now will do that & additional stuff for the next week. 
+for the homework I was working on integrating the Router into the existing Study Mode app as well as finally adding the song/timer animation. I also added a page that uses JSON to randomly generate an encouraging quote depending on the category. I had difficulties integrating the LogIn page, but asked about it in class & now will do that & additional stuff for the next week. 
 
 ## Week 5
 _This is the homework repo: [week5](https://github.com/zhuanya28/molab-2024-01-anya/tree/0cff116c4ce7b6d078341a1fdbf557f58c1d1ff7/week05/weekfive)_
