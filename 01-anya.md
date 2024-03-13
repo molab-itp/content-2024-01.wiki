@@ -1,5 +1,5 @@
 ## Week 6
-_This is the homework repo: [week5]()_
+_This is the homework repo: [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/4d5e8727a3e5bbe0f5257159d253351789efcd2e/week06/week06)_
 ### home: 
 
 Next days of SwiftUI
