@@ -28,7 +28,7 @@ Total hours of learning: 7-8 hours
 
 ## Week 6
 1. Continued with 100 Days of SWIFTUI and currently on Project 6.
-2. Experimented with JSON encoding and decoding with Userdefaults. 
+2. Experimented with JSON encoding and decoding with Userdefaults. Applied this feature to the countdown app made in the previous week
 3. Continued to read documentations and samples for RealityKit and ARKit
 
 Total hours of learning: 5~7 hours
