@@ -25,3 +25,10 @@ Total hours of learning: 7-8 hours
 ## Week 5
 
 1. I have started experimenting with the technical part of my final project as I plan to use ARKit (accidentally I find out a new library called RealityKit). However, I have some problems reading Apple's documentations. Even though there are alternative documentations and tutorials, Apple's is one of the most concise ones. [Documentation I am talking about](https://developer.apple.com/documentation/arkit/arkit_in_ios/environmental_analysis/placing_objects_and_handling_3d_interaction)
+
+## Week 6
+1. Continued with 100 Days of SWIFTUI and currently on Project 6.
+2. Experimented with JSON encoding and decoding with Userdefaults. 
+3. Continued to read documentations and samples for RealityKit and ARKit
+
+Total hours of learning: 5~7 hours
