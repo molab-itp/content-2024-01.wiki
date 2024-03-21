@@ -13,10 +13,37 @@ Applied "WKWebView" to show p5.js on iOS
 **Week03:**
 Adjusted the layout of the sketch page (in WebContentView.swift)
 
-**Week03:**
+**Week04:**
+Tried to do "Save Animation"(Failed)
 
-**Week03:**
+**Week05:**
+Created "Search" with url request to p5 api
 
-**Week03:**
+**Week06:**
+Updated "Search" function
+
+**Week07:**
+Made "MyCollection" Tabview
+
+**Week08:**
+Tried to do "Save Animation"(Failed Again)
+
+**Week09(plan):**
+"Pistagram" backend
+
+**Week10(plan):**
+"Pistagram" backend
+
+**Week11(plan):**
+Save Animation
+
+**Week12(plan):**
+Save Animation
+
+**Week13(plan):**
+Adjustment
+
+**Week14(plan):**
+Adjustment
 
 
