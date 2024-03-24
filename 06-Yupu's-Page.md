@@ -32,3 +32,11 @@ Total hours of learning: 7-8 hours
 3. Continued to read documentations and samples for RealityKit and ARKit
 
 Total hours of learning: 5~7 hours
+
+## Week 7
+For this week's assignment, I decided to further explore RealityKit and images because these are the two essential features of my final project. I was able to use PhotosPicker to access the user's photo album, but the AR function does not work very well. The AR scene is working and the 3D object can be placed, but the object's material is not updated with the user's selection of image as expected. Here are some resources I have referred to
+1. https://developer.apple.com/documentation/arkit/arkit_in_ios/environmental_analysis/placing_objects_and_handling_3d_interaction
+2. https://maxxfrazer.medium.com/realitykit-component-entity-bc59acb60728
+3. https://stackoverflow.com/questions/65461516/how-do-i-trigger-updateuiview-of-a-uiviewrepresentable
+
+I also tried to use ChatGPT to spot any issue, but it failed to do so.
