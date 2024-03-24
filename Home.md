@@ -7,6 +7,7 @@ Welcome to the content-2024-01 wiki!
 **Week 07 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
+- Yupu Chen -- [AR Picture](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working))
 
 ## Week 06 Homework
 
