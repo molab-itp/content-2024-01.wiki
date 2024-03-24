@@ -28,10 +28,20 @@ Text array
 
 Mondrian Random Generator
 
+<img width="233" alt="Screenshot 2024-02-12 at 3 25 26 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/3700bc00-3214-44bb-9e09-6d39db00c460">
+<img width="222" alt="Screenshot 2024-02-12 at 3 25 37 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/5c64f15b-b86f-4137-bee3-29a041c1ac82">
+<img width="222" alt="Screenshot 2024-02-12 at 3 25 56 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/dc59f0a3-a77c-4633-8eef-cbeaf25b58a3">
+
+
 # Week 5
 
 Sound backing track player with Midi
 
+<img width="868" alt="Screenshot 2024-02-26 at 3 07 37 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/ba1dc16e-76e0-4d71-aabe-b74ac23662a9">
+
+
 # Week 6
 Midi
 Recording with Json
+
+<img width="865" alt="Screenshot 2024-03-11 at 3 57 21 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/c1894118-7f3c-4447-96a0-ec90d93f352f">
