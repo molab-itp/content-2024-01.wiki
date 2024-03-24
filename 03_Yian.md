@@ -14,10 +14,11 @@ Homework page for Molab 2024
 # Week 2
 
 100 day of swift
-
+[Swift cookbook](https://www.kodeco.com/books/swift-cookbook/v1.0)
 # Week 3
 
 Text array
+
 <img width="520" alt="Screenshot 2024-02-05 at 4 20 42 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/5a98d519-cda9-4d19-966b-5fccdf50a2d0">
 
 # Week 4
