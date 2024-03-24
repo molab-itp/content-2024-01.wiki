@@ -9,11 +9,14 @@ Homework page for Molab 2024
 
 # Week 1
 
-100 day of swift
+100 day of swift Day 1-7
+
+[100 Days](https://www.hackingwithswift.com/100)
 
 # Week 2
 
-100 day of swift
+100 day of swift Day 7-14
+
 [Swift cookbook](https://www.kodeco.com/books/swift-cookbook/v1.0)
 # Week 3
 
@@ -23,11 +26,11 @@ Text array
 
 # Week 4
 
-Sound backing track player 
+Mondrian Random Generator
 
 # Week 5
 
-100 day of swift
+Sound backing track player with Midi
 
 # Week 6
 Midi
