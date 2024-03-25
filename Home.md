@@ -16,6 +16,7 @@ Welcome to the content-2024-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
 - Yupu Chen -- [AR Picture (Not Working)](<https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working)>)
+- Anya -- [Choosing a pic & generating a background](https://github.com/zhuanya28/molab-2024-01-anya/tree/7af844b6eae11825717f287a11fce612ec21c0b1/week07/week07)
 
 ## Week 06 Homework
 
