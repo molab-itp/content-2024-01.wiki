@@ -18,7 +18,7 @@ Welcome to the content-2024-01 wiki!
 - Yupu Chen -- [AR Picture (Not Working)](<https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working)>)
 - Anya -- [Choosing a pic & generating a background](https://github.com/zhuanya28/molab-2024-01-anya/tree/7af844b6eae11825717f287a11fce612ec21c0b1/week07/week07)
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala)
-
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week7)
 ## Week 06 Homework
 
 - json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
