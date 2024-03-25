@@ -2,7 +2,7 @@ Welcome to the content-2024-01 wiki!
 
 ## Week 08 Homework
 
-- photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
+- video [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
 
 **Week 08 Homework Links**
 
@@ -15,7 +15,7 @@ Welcome to the content-2024-01 wiki!
 **Week 07 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
-- Yupu Chen -- [AR Picture (Not Working)](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working))
+- Yupu Chen -- [AR Picture (Not Working)](<https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working)>)
 
 ## Week 06 Homework
 
