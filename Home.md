@@ -20,6 +20,7 @@ Welcome to the content-2024-01 wiki!
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week7)
 ## Week 06 Homework
+- Tamanna --[Week07](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week07)
 
 - json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
 
