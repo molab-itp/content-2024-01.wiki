@@ -25,3 +25,18 @@ Total hours of learning: 7-8 hours
 ## Week 5
 
 1. I have started experimenting with the technical part of my final project as I plan to use ARKit (accidentally I find out a new library called RealityKit). However, I have some problems reading Apple's documentations. Even though there are alternative documentations and tutorials, Apple's is one of the most concise ones. [Documentation I am talking about](https://developer.apple.com/documentation/arkit/arkit_in_ios/environmental_analysis/placing_objects_and_handling_3d_interaction)
+
+## Week 6
+1. Continued with 100 Days of SWIFTUI and currently on Project 6.
+2. Experimented with JSON encoding and decoding with Userdefaults. Applied this feature to the countdown app made in the previous week
+3. Continued to read documentations and samples for RealityKit and ARKit
+
+Total hours of learning: 5~7 hours
+
+## Week 7
+For this week's assignment, I decided to further explore RealityKit and images because these are the two essential features of my final project. I was able to use PhotosPicker to access the user's photo album, but the AR function does not work very well. The AR scene is working and the 3D object can be placed, but the object's material is not updated with the user's selection of image as expected. Here are some resources I have referred to
+1. https://developer.apple.com/documentation/arkit/arkit_in_ios/environmental_analysis/placing_objects_and_handling_3d_interaction
+2. https://maxxfrazer.medium.com/realitykit-component-entity-bc59acb60728
+3. https://stackoverflow.com/questions/65461516/how-do-i-trigger-updateuiview-of-a-uiviewrepresentable
+
+I also tried to use ChatGPT to spot any issue, but it failed to do so.

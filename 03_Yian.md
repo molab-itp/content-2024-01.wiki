@@ -6,3 +6,42 @@ Homework page for Molab 2024
 - Spotify which has some new features allow multi device communication
 
 - probably use the ARkit or another APIs
+
+# Week 1
+
+100 day of swift Day 1-7
+
+[100 Days](https://www.hackingwithswift.com/100)
+
+# Week 2
+
+100 day of swift Day 7-14
+
+[Swift cookbook](https://www.kodeco.com/books/swift-cookbook/v1.0)
+# Week 3
+
+Text array
+
+<img width="520" alt="Screenshot 2024-02-05 at 4 20 42 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/5a98d519-cda9-4d19-966b-5fccdf50a2d0">
+
+# Week 4
+
+Mondrian Random Generator
+
+<img width="233" alt="Screenshot 2024-02-12 at 3 25 26 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/3700bc00-3214-44bb-9e09-6d39db00c460">
+<img width="222" alt="Screenshot 2024-02-12 at 3 25 37 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/5c64f15b-b86f-4137-bee3-29a041c1ac82">
+<img width="222" alt="Screenshot 2024-02-12 at 3 25 56 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/dc59f0a3-a77c-4633-8eef-cbeaf25b58a3">
+
+
+# Week 5
+
+Sound backing track player with Midi
+
+<img width="868" alt="Screenshot 2024-02-26 at 3 07 37 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/ba1dc16e-76e0-4d71-aabe-b74ac23662a9">
+
+
+# Week 6
+Midi
+Recording with Json
+
+<img width="865" alt="Screenshot 2024-03-11 at 3 57 21 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/c1894118-7f3c-4447-96a0-ec90d93f352f">

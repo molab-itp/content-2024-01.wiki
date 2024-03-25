@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 08 Homework
+
+- video [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
+
+**Week 08 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week08)
+
 ## Week 07 Homework
 
 - photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/07_photo.md#homework-week07)
@@ -7,8 +15,17 @@ Welcome to the content-2024-01 wiki!
 **Week 07 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week07)
+- Yupu Chen -- [AR Picture (Not Working)](<https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week07%20(Not%20Working)>)
+- Anya -- [Choosing a pic & generating a background](https://github.com/zhuanya28/molab-2024-01-anya/tree/7af844b6eae11825717f287a11fce612ec21c0b1/week07/week07)
+- Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala)
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week7)
+- Tamanna --[Week07](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week07)
+- Jiaqi --[P5 Viewer week07 (Save to My Collections)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/tree/main/P5.js%20Viewer%200.13%20gyro%20and%20zoom%20unavailable)
+- Yian -- [Week07](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week07)
+
 
 ## Week 06 Homework
+
 
 - json+files [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/06_data.md#homework-week06)
 
