@@ -9,3 +9,21 @@
 
 ### Final project
 - An app that allows users to automatically create new Spotify playlists based on audio features they selected.
+
+## Week3
+
+![signal-2024-01-24-191706_002](https://github.com/molab-itp/content-2024-01/assets/142470034/87809d53-e8c7-4c69-8f0f-a7ba55b93bb0)
+
+## Week4
+
+<img width="554" alt="截屏2024-02-12 15 17 20" src="https://github.com/molab-itp/content-2024-01/assets/142470034/77c5e400-d988-4f2c-aaf0-b9f3cceef66e">
+
+## Week5
+
+<img width="284" alt="截屏2024-02-26 15 15 35" src="https://github.com/molab-itp/content-2024-01/assets/142470034/1333d3f2-ff2c-4b80-bffd-a7cb020e860c">
+<img width="280" alt="截屏2024-02-26 15 15 59" src="https://github.com/molab-itp/content-2024-01/assets/142470034/9ad6025b-76f0-4d89-ad27-634a1279dcaf">
+
+## Week6
+
+<img width="224" alt="截屏2024-03-11 15 27 17" src="https://github.com/molab-itp/content-2024-01/assets/142470034/c676306a-c303-4217-bdad-99c26907e552">
+
