@@ -34,7 +34,7 @@ In Class:
 1. Geometry Reader - Its a closure that gets exposed to one parameter. You can get width and height of surface
 
 Homework:
-1. For thsi week, I am continuing to work on the music app that i made last week. Since I am not feeling well, I couldnt work on a lot of things, but tried making things better.
+1. For thsi week, I am continuing to work on the music app that i made last week. Since I am not feeling well, I couldnt work on a lot of things, but I tried to make the UI better.
 
 
 # Week 5:-
@@ -53,3 +53,9 @@ Then make another file that would serves as a bundle decoder
 In Class:
 1. To make the coded view easy to read: Introduce a variable called and add someView to it and put the code for that in there. Then add that view to the main content code
 2. If it has a dependancy on anothjer variable, then pass the data using a function. Example func timeBarView (geo : GeometryProxy) -> some View
+
+# Week 7:
+In Class:
+1. Started working on my final project. 
+2. Apple 3D Capture Code: https://developer.apple.com/videos/play/wwdc2021/10076/
+3. To get rif of a .git file in a folder: Command + Shift + >
