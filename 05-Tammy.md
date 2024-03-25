@@ -57,5 +57,6 @@ In Class:
 # Week 7:
 In Class:
 1. Started working on my final project. 
-2. Apple 3D Capture Code: https://developer.apple.com/videos/play/wwdc2021/10076/
+2. Apple 3D Capture Code - https://developer.apple.com/videos/play/wwdc2021/10076/
 3. To get rif of a .git file in a folder: Command + Shift + >
+4. Combine Framework - 
