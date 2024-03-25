@@ -20,6 +20,9 @@ Welcome to the content-2024-01 wiki!
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week7)
 - Tamanna --[Week07](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy/tree/main/Week07)
+- Jiaqi --[P5 Viewer week07 (Save to My Collections)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/tree/main/P5.js%20Viewer%200.13%20gyro%20and%20zoom%20unavailable)
+
+
 ## Week 06 Homework
 
 
