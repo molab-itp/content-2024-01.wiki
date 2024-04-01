@@ -4,6 +4,10 @@ Welcome to the content-2024-01 wiki!
 
 - multi [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/09_multi.md#homework-week09)
 
+**Week 09 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week09)
+
 ## Week 08 Homework
 
 - video [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
