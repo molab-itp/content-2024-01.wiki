@@ -21,7 +21,7 @@ Welcome to the content-2024-01 wiki!
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week8)
 - Ruby -- [Week 08 Avala work-in-progress](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week08)
 - Jiaqi -- [P5 Viewer Week08 (Trying to apply CCapture.js)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
-- Yian -- [Week 08](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week08)
+- Yian -- [Week 08 Progress](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week08)
 
 ## Week 07 Homework
 
