@@ -17,7 +17,7 @@ Welcome to the content-2024-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week08)
 - Anya -- [Continuing improving Study Timer: integration with background generator](https://github.com/zhuanya28/molab-2024-01-anya/tree/8909cfb7807979d02d0069dba4df6584184755cf/week08)
 - Yupu -- [Week 08 Not Working!](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week%2008%20New)
-
+- Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week，)
 ## Week 07 Homework
 
 - photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/07_photo.md#homework-week07)
