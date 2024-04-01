@@ -7,6 +7,7 @@ Welcome to the content-2024-01 wiki!
 **Week 08 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week08)
+- Anya -- [Continuing improving Study Timer: integration with background generator](https://github.com/zhuanya28/molab-2024-01-anya/tree/8909cfb7807979d02d0069dba4df6584184755cf/week08)
 
 ## Week 07 Homework
 
