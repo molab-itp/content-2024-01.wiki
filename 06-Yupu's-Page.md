@@ -40,3 +40,6 @@ For this week's assignment, I decided to further explore RealityKit and images b
 3. https://stackoverflow.com/questions/65461516/how-do-i-trigger-updateuiview-of-a-uiviewrepresentable
 
 I also tried to use ChatGPT to spot any issue, but it failed to do so.
+
+## Week 8
+This week, I looked into threads and DispatchQueue to better understand the update of UIs and background processing. I also studies the ARstarterscene, which helps me better understand how RealityKit works and interactions among anchors, entities, and scenes. Based on these understanding, I updated the previous AR app. The AR function so far works very well and user is able to place photos in their phone album to the environment in the form of boxex. However, I tried to create a photo selection view where some works of art are stored. This is not working. Details and resources I used are in the README file of the project folder.
