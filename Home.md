@@ -19,8 +19,9 @@ Welcome to the content-2024-01 wiki!
 - Anya -- [Continuing improving Study Timer: integration with background generator](https://github.com/zhuanya28/molab-2024-01-anya/tree/8909cfb7807979d02d0069dba4df6584184755cf/week08)
 - Yupu -- [Week 08 Not Working!](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week%2008%20New)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week，)
-## Week 07 Homework
 - Ruby -- [Week 08 Avala work-in-progress](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week08)
+
+## Week 07 Homework
 
 - photos [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/07_photo.md#homework-week07)
 
