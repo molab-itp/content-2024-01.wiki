@@ -20,6 +20,7 @@ Welcome to the content-2024-01 wiki!
 - Yupu -- [Week 08 Not Working!](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week%2008%20New)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week8)
 - Ruby -- [Week 08 Avala work-in-progress](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week08)
+- Jiaqi -- [Week 08 Trying to apply CCapture.js](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
 
 ## Week 07 Homework
 
