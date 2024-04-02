@@ -1,3 +1,25 @@
+## Week 8
+_This is the homework repo: [week8](https://github.com/zhuanya28/molab-2024-01-anya/tree/8909cfb7807979d02d0069dba4df6584184755cf/week08)_
+### home: 
+
+Next days of SwiftUI
+
+time spent: around 8 hours
+
+for my homework this week i continued working on my Study Mode App, so I integrated last week's code into my existing Study Mode app. I also focused on improving the design of the app.
+
+
+## Week 7
+_This is the homework repo: [week7](https://github.com/zhuanya28/molab-2024-01-anya/tree/8909cfb7807979d02d0069dba4df6584184755cf/week07/week07)_
+### home: 
+
+Next days of SwiftUI
+
+time spent: around 7-8 hours
+
+for my homework this week i have utilized one of the example provided on github where background color is getting generated depending on the picture. i then decided to merge it with the photo selection app, so that a user could choose the photo from their own library. 
+
+
 ## Week 6
 _This is the homework repo: [week6](https://github.com/zhuanya28/molab-2024-01-anya/tree/4d5e8727a3e5bbe0f5257159d253351789efcd2e/week06/week06)_
 ### home: 
