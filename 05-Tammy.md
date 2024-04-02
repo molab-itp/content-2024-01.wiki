@@ -60,3 +60,13 @@ In Class:
 2. Apple 3D Capture Code - https://developer.apple.com/videos/play/wwdc2021/10076/
 3. To get rif of a .git file in a folder: Command + Shift + >
 4. Combine Framework - 
+
+# Week 8:
+In Class:
+1. Tab View to have icons at the bottom so that when scrolling, nothing moves.
+2. To open the preview: Command + option + enter
+3. Debugger: 
+- Click on the line where you want to debug, run on simulator. 
+- Then the simulator will run untill this poiint is hit. 
+- Then at the bottom, click "step Into" 
+4. Window - Devices& Simulator - Find The App - Select - Option to Downlaod Container
