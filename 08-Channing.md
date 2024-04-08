@@ -56,9 +56,18 @@
 
 # Final Project Proposal
 ## Trail Hunt
-Trail hunt is a scavenger hunting liked application that promoting outdoor activities. Any user can facilitate a trail hunt by selecting a destination on the map and he/she will then create a room code. Participants are counted as being successful if they appear at the exact spot. During the participant's hunt, the application emits an audio cue based on their distance from the destination; the closer the distance, the louder the audio.
-> Time count down
-> Interactive map
-> Audio Incorporation
-> Cloud
+Trail hunt is a scavenger hunting liked application that promoting outdoor activities. Any user can initiate a trail hunt by selecting a destination on the map and he/she will then create a room code. Participants are counted as being successful if they appear at the exact spot. During the participant's hunt, the application emits an audio cue based on their distance from the destination; the closer the distance, the louder the audio.
+
+### Time count down
+> The initiator needs to set the expiration date before starting...
+
+### Interactive map
+> Interactive map is one of the major function in this application...
+
+### Audio Incorporation
+> Physical distance vs. volume ...
+> Allow initiators to record their own audio hint...
+
+### Cloud
+> It just cloud...
 
