@@ -2,7 +2,7 @@ Welcome to the content-2024-01 wiki!
 
 ## Week 10 Homework
 
-- multi [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/10_multi.md#homework-week10)
+- final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/10_multi.md#homework-week10)
 
 **Week 10 Homework Links**
 
