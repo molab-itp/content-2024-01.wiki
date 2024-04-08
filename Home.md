@@ -18,6 +18,7 @@ Welcome to the content-2024-01 wiki!
 - Yupu Chen -- [Wee09](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week09)
 - Ruby Zhang -- [Avala Week09](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week09)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week9)
+- Anya -- [week9](https://github.com/zhuanya28/molab-2024-01-anya/tree/141f1e612bdbeb87b107b09a1985e4e5aa83cafe/week09)
 ## Week 08 Homework
 
 - video [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
