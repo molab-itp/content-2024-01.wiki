@@ -21,7 +21,7 @@ Welcome to the content-2024-01 wiki!
 - Anya -- [week9](https://github.com/zhuanya28/molab-2024-01-anya/tree/141f1e612bdbeb87b107b09a1985e4e5aa83cafe/week09)
 - Tamanna -- [Final](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy.git)
 - Jiaqi -- [P5.js Viewer (firebase!)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
-
+- Channing Yang -- [Week09](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/FinalProject)
 
 
 ## Week 08 Homework
