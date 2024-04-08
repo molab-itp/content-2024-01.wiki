@@ -16,6 +16,7 @@ Welcome to the content-2024-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week09)
 - Yupu Chen -- [Wee09](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week09)
+- Ruby Zhang -- [Avala Week09](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week09)
 
 ## Week 08 Homework
 
