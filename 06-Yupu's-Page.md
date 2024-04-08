@@ -43,3 +43,6 @@ I also tried to use ChatGPT to spot any issue, but it failed to do so.
 
 ## Week 8
 This week, I looked into threads and DispatchQueue to better understand the update of UIs and background processing. I also studies the ARstarterscene, which helps me better understand how RealityKit works and interactions among anchors, entities, and scenes. Based on these understanding, I updated the previous AR app. The AR function so far works very well and user is able to place photos in their phone album to the environment in the form of boxex. However, I tried to create a photo selection view where some works of art are stored. This is not working. Details and resources I used are in the README file of the project folder.
+
+## Week 9
+For this week, I spent half of the time looking into Firebase and multi-user experiences. I created my own Firebase project and built the FireCard with my own datebase. For the rest of the work, I kept working on my final project. I combined UI elements with the AR function and it works well right now. My plan for the next week is to develop the image selection function so that users can put the selected artwork to their virtual environment using Combine and models.
