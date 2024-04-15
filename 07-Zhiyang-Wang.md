@@ -56,3 +56,12 @@ thinking
 - **Achievements:** Developed a foundational understanding of Swift and SwiftUI, experimented with AR technologies and created a roadmap for further learning.
 - **Next Steps:** Complete the final project, deepen my understanding of AR technologies, and contribute to open-source projects.
 - **Final Thoughts:** This journey has been both challenging and rewarding. Swift and SwiftUI have opened new horizons in iOS development, and I'm excited for what lies ahead.
+
+##Final-Project-Proposal-AssistiveTools-MossForYou
+
+- **It is an app that allows users who can read Moss Code to access the information without using their ears/eyes.
+- **Open the App, simple click and get the code
+
+
+
+
