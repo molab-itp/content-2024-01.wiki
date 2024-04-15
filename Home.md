@@ -10,6 +10,9 @@ Welcome to the content-2024-01 wiki!
 - Yupu Chen -- [Week10](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week10)
 - Tamanna -- [Final](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week10)
+- Jiaqi -- [P5 Viewer final proposal](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/blob/main/README.md)
+
+
 
 ## Week 09 Homework
 
