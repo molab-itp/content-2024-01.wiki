@@ -61,9 +61,9 @@ Key Features:
 - User-friendly Interface: Intuitive design for easy navigation and filter application.
 
 - [Metal](https://github.com/dehesa/Metal)
+- [MSL examples](https://github.com/satoshi0212/MSLExamples?tab=readme-ov-file)
 
-## Feedbacks
-Fashion oriented 
-AR
-3D reconstruction 
-marvelous designer
+### Feedbacks
+Fashion oriented AR experience utilizing 3D scan and pose detection
+Rendering convincing AR experience with 3D reconstruction
+Fabric simulation reference - marvelous designer
