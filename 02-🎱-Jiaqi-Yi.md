@@ -1,5 +1,14 @@
 # P5.js Mobile Viewer
 
+## To-do:
+1. Save Animation
+2. Gyroscope Cursor
+3. Smarter Pistagram
+4. Auto-fill canvas
+5. Open in browser
+6. Paste Link
+
+
 ### [Overview]
 
 The P5.js Mobile Viewer is an application that leverages the official p5.js Web Editor API to display, present, and share p5.js sketches. It serves as a platform where artists can publish their work for broader exposure and enables the viewing of sketches on mobile devices. This application aims to attract both p5.js artists and generative art enthusiasts by providing a decentralized platform where all users are considered equal.
