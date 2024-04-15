@@ -27,7 +27,8 @@ If there is time left, I would like to also figure out a way to create a widget 
 
 
 ## some resources 
-- Unsplash API: _https://github.com/unsplash/unsplash-photopicker-ios_
+- Unsplash API: _https://github.com/unsplash/unsplash-photopicker-ios_ 
+    - https://www.youtube.com/watch?v=CmOe9vNopjU
 - Apple Music API: _https://developer.apple.com/documentation/applemusicapi/_
 - Pomodoro timers inspiration:
     - https://kavsoft.dev/swiftui_3.0_pomodoro_timer_may
