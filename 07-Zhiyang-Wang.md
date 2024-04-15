@@ -7,8 +7,8 @@ iMessage - clear - interactive - interesting
 **final project**
 ## Final-Project-Proposal-AssistiveTools-MossForYou
 
-- ** It is an app that allows users who can read Moss Code to access the information without using their ears/eyes.
-- ** Open the App, simple click and get the code
+- It is an app that allows users who can read Moss Code to access the information without using their ears/eyes.
+- Open the App, simple click and get the code
 
 ## Week 1: Dipping My Toes in Swift
 
