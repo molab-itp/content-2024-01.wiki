@@ -1,63 +1,55 @@
-https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/tree/main
+# P5.js Mobile Viewer - Project Wiki
 
-##[Final Proposal]: This is the p5.js mobile viewer that shows, presents and shares sketches from p5.js.
+### Overview
 
-Using the offical API from p5.js web editor, every user can access to sketches that belong to a specific artist, with the name of the author.
+The P5.js Mobile Viewer is an application that leverages the official p5.js Web Editor API to display, present, and share p5.js sketches. It serves as a platform where artists can publish their work for broader exposure and enables the viewing of sketches on mobile devices. This application aims to attract both p5.js artists and generative art enthusiasts by providing a decentralized platform where all users are considered equal.
 
-For p5.js artists, it's a place for them to publish their works to more people, as well as displaying the sketches on mobile devices.
+### Key Features
+Artist side: Artists can upload their sketches and `manage their collections`.
+Mobile Compatibility: Optimized for viewing on mobile devices.
+Art Discovery: Users can explore new and existing artworks by various artists.
+Feedback
 
-For generative art fans, it's a place they can keep track of artists and also get fresh new artworks in the world.
+### Differentiation: Consider what sets this mobile viewer apart from standard websites. Could include features like sketches optimized for mobile viewing.
+Suggestion by Zhiyang
+Development Journey
 
-This is an decentralized place. Every user here are equivalent. Enjoy!
+### Pre-Class Preparation
+Programming Experience:
+JavaScript: 6 months
+Java: 3 months
+Python: 9 months (with Unity)
+C#: 4 months (with Unity)
+C++: 4 months (with Arduino)
+Favorite Mobile App: Settings app, valued for its stability and depth.
+Project Concept: Exploring applications for Apple Glasses in the realm of landscape and architecture, possibly developing a sightseeing app.
+Weekly Updates
+## Week 01
 
-**[FeedBack]**:
+Initiated the project with the concept of a "P5 Mobile App" and branded it as "P5 Viewer."
+## Week 02
 
-Think about what makes it different from using website. (Zhiyang)
-Example sketches optimized for phones.
+Implemented "WKWebView" to display p5.js sketches on iOS.
+## Week 03
 
-##**(Before Class):**
-What programming languages have you used? how much? Javascript:6 month; Java:3 month; Python:9 month; C#:4 month, all with unity; C++: 4 month, all with arduino What is your favorite mobile app and why? Settings. It is safe and steady, with a lot you can discover. If you have a concept for a final project write a short description I want to discover in Apple Glasses and make something related to landscape and architecture, maybe a sightseeing app.
+Refined the layout of the sketch page in WebContentView.swift.
+## Week 04
 
-##**Week01:**
-Started an idea of "P5 Mobile APP" and named "P5 Viewer"
+Attempted to implement a "Save Animation" feature (unsuccessful).
+## Week 05
 
-##**Week02:**
-Applied "WKWebView" to show p5.js on iOS
+Developed a "Search" function using an API request to p5.js.
+## Week 06
 
-##**Week03:**
-Adjusted the layout of the sketch page (in WebContentView.swift)
+Enhanced the "Search" functionality.
+## Week 07
 
-##**Week04:**
-Tried to do "Save Animation"(Failed)
+Created a "My Collection" tab view.
+## Week 08
 
-##**Week05:**
-Created "Search" with url request to p5 api
+Second attempt at implementing "Save Animation" (unsuccessful).
+## Future Plans (Weeks 09-14)
 
-##**Week06:**
-Updated "Search" function
-
-##**Week07:**
-Made "MyCollection" Tabview
-
-##**Week08:**
-Tried to do "Save Animation"(Failed Again)
-
-##**Week09(plan):**
-"Pistagram" backend
-
-##**Week10(plan):**
-"Pistagram" backend
-
-##**Week11(plan):**
-Save Animation
-
-##**Week12(plan):**
-Save Animation
-
-##**Week13(plan):**
-Adjustment
-
-##**Week14(plan):**
-Adjustment
-
-
+Weeks 09-10: Develop the "Pistagram" backend.
+Weeks 11-12: Continue efforts to implement "Save Animation".
+Weeks 13-14: General adjustments and optimizations.
