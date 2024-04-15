@@ -53,3 +53,8 @@ Final Project Proposal
 For the final projet, I plan to develop an AR app that allows users to put famous works of art to their own environment, creating a curation experience for users as if they are the curators in museums. The inspiration of this project comes from a project at a Dutch museum called DIY Archive, in which people were asked to pull up their favorite pieces from the collections and hang them onto the wall along with others' selections. They were free to take down others' choices or change positions. This shows the participatory feature of modern museums and exhbitions. It also explores the roles of museums as places of education, communication, and collaboration rather than just one-sided monologue.
 
 So far, I've finished the basic AR setups and functions as well as some of the UI designs. I will later add the function that enables users to further choose and edit the positions and sizes of their selected works in the AR environment as well as community sharing functions.
+
+Suggestions (from slayest Anya):
+1. Set an anchor point on the screen to inform the user of the approximate position of the image to be placed.
+2. Enable the user to delete images.
+3. Allow the user to toggle the display of name.
