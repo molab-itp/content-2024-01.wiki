@@ -45,3 +45,25 @@ Midi
 Recording with Json
 
 <img width="865" alt="Screenshot 2024-03-11 at 3 57 21 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/c1894118-7f3c-4447-96a0-ec90d93f352f">
+
+# Final Proposal
+
+### Swift Video Filters App
+
+Develop a prototype iOS app using Swift, integrating the Metal Shading Language for GPU-accelerated graphics and CoreML for intelligent filter applications. The app, named DynamicLens, will allow users to apply six unique video filters in real-time to enhance user engagement and creativity on mobile devices.
+
+Key Features:
+
+- Six Customizable Video Filters: Utilizing Metal for real-time processing, including artistic, vintage, noir, sepia, sketch, and thermal filters.
+- CoreML Integration: Leverage machine learning to detect scenes and suggest optimal filters or adjustments automatically.
+- Live Preview and Capture: Users can see filter effects in real-time before capturing videos.
+- Social Sharing: Easy sharing options to popular social media platforms directly from the app.
+- User-friendly Interface: Intuitive design for easy navigation and filter application.
+
+- [Metal](https://github.com/dehesa/Metal)
+
+## Feedbacks
+Fashion oriented 
+AR
+3D reconstruction 
+marvelous designer
