@@ -22,7 +22,7 @@ Art Discovery: Users can explore new and existing artworks by various artists.
 Consider what sets this mobile viewer apart from standard websites. Could include features like sketches optimized for mobile viewing.
 Suggestion (Zhiyang)
 
-### Pre-Class Preparation
+### Week0: (Pre-Class Preparation)
 Programming Experience:
 JavaScript: 6 months
 Java: 3 months
