@@ -70,3 +70,10 @@ In Class:
 - Then the simulator will run untill this poiint is hit. 
 - Then at the bottom, click "step Into" 
 4. Window - Devices& Simulator - Find The App - Select - Option to Downlaod Container
+
+# Week 9+10:
+Final Proposal Feedback, Yian:
+1. MetalAPI. 
+2. Apply Shaders and create 3D graphics. 
+3. Connect Internally if possible.
+
