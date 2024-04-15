@@ -71,7 +71,14 @@ In Class:
 - Then at the bottom, click "step Into" 
 4. Window - Devices& Simulator - Find The App - Select - Option to Downlaod Container
 
-# Week 9+10:
+# Week 9:
+Final Proposal:
+1. Fashion AR App.
+2. 3D scan the garments you have to Augment it on a human body to see how the garment will look on you.
+3. There is a Login Page to make everything personal to you.
+4. All the Login Credentials are stored within the App and are visible on the Account View.
+
+# Week 10:
 Final Proposal Feedback, Yian:
 1. MetalAPI. 
 2. Apply Shaders and create 3D graphics. 
