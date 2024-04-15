@@ -20,6 +20,12 @@ My goal for the next weeks is to dive into designing a user-friendly and aesthet
 If there is time left, I would like to also figure out a way to create a widget for the app? For the home screen? But I am still uncertain about that one. If I could do that without publishing the app, I will be working on that too. 
 
 
+### feedback from Yupu
+- study room for collaboration (share the timer?)
+- "quote of the day" on the Launch Screen instead of the inspirational corner 
+
+
+
 ## some resources 
 - Unsplash API: _https://github.com/unsplash/unsplash-photopicker-ios_
 - Apple Music API: _https://developer.apple.com/documentation/applemusicapi/_
