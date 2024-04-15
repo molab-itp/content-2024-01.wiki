@@ -1,4 +1,3 @@
-This is the homework page of Jiaqi Yi.
 https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/tree/main
 
  [Final Proposal]: This is the p5.js mobile viewer that shows, presents and shares sketches from p5.js.
