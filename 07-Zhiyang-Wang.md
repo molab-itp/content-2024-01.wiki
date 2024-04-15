@@ -5,7 +5,11 @@ Javascript, Python
 iMessage - clear - interactive - interesting
 
 **final project**
-thinking
+## Final-Project-Proposal-AssistiveTools-MossForYou
+
+- ** It is an app that allows users who can read Moss Code to access the information without using their ears/eyes.
+- ** Open the App, simple click and get the code
+
 ## Week 1: Dipping My Toes in Swift
 
 - **Objective:** Begin the 14-day Swift tutorial marathon.
@@ -57,10 +61,7 @@ thinking
 - **Next Steps:** Complete the final project, deepen my understanding of AR technologies, and contribute to open-source projects.
 - **Final Thoughts:** This journey has been both challenging and rewarding. Swift and SwiftUI have opened new horizons in iOS development, and I'm excited for what lies ahead.
 
-##Final-Project-Proposal-AssistiveTools-MossForYou
 
-- **It is an app that allows users who can read Moss Code to access the information without using their ears/eyes.
-- **Open the App, simple click and get the code
 
 
 
