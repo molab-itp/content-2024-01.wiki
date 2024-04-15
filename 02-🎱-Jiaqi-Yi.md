@@ -1,18 +1,17 @@
-# P5.js Mobile Viewer - Project Wiki
+# P5.js Mobile Viewer
 
-### Overview
+### [Overview]
 
 The P5.js Mobile Viewer is an application that leverages the official p5.js Web Editor API to display, present, and share p5.js sketches. It serves as a platform where artists can publish their work for broader exposure and enables the viewing of sketches on mobile devices. This application aims to attract both p5.js artists and generative art enthusiasts by providing a decentralized platform where all users are considered equal.
 
-### Key Features
+### [Key Features]
 Artist side: Artists can upload their sketches and `manage their collections`.
 Mobile Compatibility: Optimized for viewing on mobile devices.
 Art Discovery: Users can explore new and existing artworks by various artists.
-Feedback
 
-### Differentiation: Consider what sets this mobile viewer apart from standard websites. Could include features like sketches optimized for mobile viewing.
-Suggestion by Zhiyang
-Development Journey
+### [Feedback]: 
+Consider what sets this mobile viewer apart from standard websites. Could include features like sketches optimized for mobile viewing.
+Suggestion (Zhiyang)
 
 ### Pre-Class Preparation
 Programming Experience:
