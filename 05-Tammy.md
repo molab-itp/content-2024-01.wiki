@@ -73,10 +73,15 @@ In Class:
 
 # Week 9:
 Final Proposal:
-1. Fashion AR App.
-2. 3D scan the garments you have to Augment it on a human body to see how the garment will look on you.
-3. There is a Login Page to make everything personal to you.
-4. All the Login Credentials are stored within the App and are visible on the Account View.
+1. Welcome to our Fashion AR App!
+- Explore the possibilities of augmented reality technology in garment manufacturing. Our app allows you to visualize garments in 3D and preview them on a human body, facilitating the design process and enhancing collaboration.
+2. Key Features:
+- 3D Garment Visualization: Seamlessly visualize garments in augmented reality, gaining valuable insights into their fit and appearance on a human body.
+- Efficient Design Process: Streamline the garment design process by experimenting with different styles and configurations in real-time, saving time and resources.
+- Personalized User Experience: The Login Page provides access to personalized features and settings, ensuring a tailored experience that meets your specific needs.
+3. Secure Account Management:
+- Rest assured that your login credentials are securely stored within the app. Manage your account details and preferences with ease, empowering you to stay in control of your manufacturing workflow.
+
 
 # Week 10:
 Final Proposal Feedback, Yian:
