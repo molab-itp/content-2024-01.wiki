@@ -46,3 +46,10 @@ This week, I looked into threads and DispatchQueue to better understand the upda
 
 ## Week 9
 For this week, I spent half of the time looking into Firebase and multi-user experiences. I created my own Firebase project and built the FireCard with my own datebase. For the rest of the work, I kept working on my final project. I combined UI elements with the AR function and it works well right now. My plan for the next week is to develop the image selection function so that users can put the selected artwork to their virtual environment using Combine and models.
+
+## Week 10
+Final Project Proposal
+
+For the final projet, I plan to develop an AR app that allows users to put famous works of art to their own environment, creating a curation experience for users as if they are the curators in museums. The inspiration of this project comes from a project at a Dutch museum called DIY Archive, in which people were asked to pull up their favorite pieces from the collections and hang them onto the wall along with others' selections. They were free to take down others' choices or change positions. This shows the participatory feature of modern museums and exhbitions. It also explores the roles of museums as places of education, communication, and collaboration rather than just one-sided monologue.
+
+So far, I've finished the basic AR setups and functions as well as some of the UI designs. I will later add the function that enables users to further choose and edit the positions and sizes of their selected works in the AR environment as well as community sharing functions.
