@@ -1,5 +1,13 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 11 Homework
+
+- final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/11_proposal.md#homework-week11)
+
+**Week 11 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week11)
+
 ## Week 10 Homework
 
 - final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/10_multi.md#homework-week10)
@@ -12,8 +20,6 @@ Welcome to the content-2024-01 wiki!
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week10)
 - Jiaqi -- [P5 Viewer final proposal](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/blob/main/README.md)
 - Ruby -- [Avala - Week10](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week10)
-
-
 
 ## Week 09 Homework
 
@@ -30,9 +36,7 @@ Welcome to the content-2024-01 wiki!
 - Jiaqi -- [P5.js Viewer (firebase!)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
 - Channing Yang -- [Week09](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/FinalProject)
 
-
 ## Week 08 Homework
-
 
 - video [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/08_video.md#homework-week08)
 
