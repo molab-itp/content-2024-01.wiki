@@ -11,6 +11,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna -- [Final](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week10)
 - Jiaqi -- [P5 Viewer final proposal](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/blob/main/README.md)
+- Ruby -- [Avala - Week10](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week10)
 
 
 
