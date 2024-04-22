@@ -55,7 +55,19 @@ Enhanced the "Search" functionality.
 Created a "My Collection" tab view.
 ## Week 08
 
+Created a "My Collection" tab view.
+## Week 09
+
 Second attempt at implementing "Save Animation" (unsuccessful).
+## Week 10
+
+Third attempt at implementing "Save Animation" (unsuccessful).
+## Week 11
+
+Fourth attempt at implementing "Save Animation" (unsuccessful).
+## Week 12 (now)
+
+Fifth attempt at implementing "Save Animation".
 ## Future Plans (Weeks 09-14)
 
 Weeks 09-10: Develop the "Pistagram" backend.
