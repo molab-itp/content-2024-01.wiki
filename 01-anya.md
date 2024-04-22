@@ -1,5 +1,12 @@
 # finalproject
 
+## update on the final
+This week I have successfully figured out the timer & connected the Unsplash API. Now I have images that shuffle. 
+Next steps are:
+- add the launch page (already started working on it)
+- use the MusicKit
+- add an option to change the photos prompt
+
 ## proposal (before class)
 
 For my final project, I want to continue developign my Study Timer. After doing some research into existing app, I have identified the features that most of the apps on the market have. The list includes:
