@@ -71,4 +71,7 @@ Fabric simulation reference - marvelous designer
 
 # Week 11
 Research on coreML
+- [App with MetalAPI](https://youtu.be/qKjiq_r_DyI?si=3Iiy1t68D13hCzuh)
 - [Image segmentation](https://github.com/tucan9389/SemanticSegmentation-CoreML)
+- [Fast style transfer](https://github.com/lengstrom/fast-style-transfer?tab=readme-ov-file)
+- [Neural Network in metalAPI](https://developer.apple.com/videos/play/wwdc2023/10050/)
