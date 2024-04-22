@@ -47,5 +47,15 @@
 
 <img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/bdbf49c0-237f-4728-bea2-30b37f8dba1f">
 
+## Week9
+
+- Meme coin list: Implementation of Firebase scheduler to scrap Twitter API every 12 hours. 
+
+<img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/c12294a1-7db3-4b67-a3b7-364033028fa2">
+
+## Week10 & Week11
+
+<img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/fd728230-996e-4837-9db3-cd52a009b038">
+<img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/55d6f70c-96f5-4578-9dcc-2370736fe81e">
 
 
