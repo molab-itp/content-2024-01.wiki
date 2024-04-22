@@ -82,10 +82,16 @@ Final Proposal:
 3. Secure Account Management:
 - Rest assured that your login credentials are securely stored within the app. Manage your account details and preferences with ease, empowering you to stay in control of your manufacturing workflow.
 
-
 # Week 10:
 Final Proposal Feedback, Yian:
 1. MetalAPI. 
 2. Apply Shaders and create 3D graphics. 
 3. Connect Internally if possible.
 
+# Week 11:
+- Now that I have access to my 3D models, I have added the feature to rename and deleted the 3D models users do not want stored on their app.
+- I have also added an account view that shows the name and phone number of the person using the app. You also can upload your photo in your profile. 
+- The bug here is that everything restarts once you close the app.
+- Future Plans:
+1. Rigging the 3D models to Augment on human body. 
+2. Work on the UI of the app.
