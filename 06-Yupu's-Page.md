@@ -58,3 +58,10 @@ Suggestions (from slayest Anya):
 1. Set an anchor point on the screen to inform the user of the approximate position of the image to be placed.
 2. Enable the user to delete images.
 3. Allow the user to toggle the display of name.
+
+## Week 11
+Significant progress on the final project:
+
+1. The user now can choose pictures to hang onto their walls using AR technology.
+2. I modified the data model to make a better organization of the codes
+3. Tried to use raycast to locate the precise place in the world to put their work of art of their choice.
