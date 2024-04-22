@@ -62,8 +62,13 @@ Key Features:
 
 - [Metal](https://github.com/dehesa/Metal)
 - [MSL examples](https://github.com/satoshi0212/MSLExamples?tab=readme-ov-file)
+- [Shadertoy](https://www.shadertoy.com)
 
 ### Feedbacks
 Fashion oriented AR experience utilizing 3D scan and pose detection
 Rendering convincing AR experience with 3D reconstruction
 Fabric simulation reference - marvelous designer
+
+# Week 11
+Research on coreML
+- [Image segmentation](https://github.com/tucan9389/SemanticSegmentation-CoreML)
