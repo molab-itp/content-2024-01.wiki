@@ -1,12 +1,20 @@
 Welcome to the content-2024-01 wiki!
 
+## Week 13 Homework
+
+- final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/13_workshop.md#homework-week13)
+
+**Week 13 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week13)
+
 ## Week 12 Homework
 
 - final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/12_workshop.md#homework-week12)
 
 **Week 12 Homework Links**
 
-- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week11)
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week12)
 
 ## Week 11 Homework
 
