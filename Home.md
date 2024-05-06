@@ -8,6 +8,7 @@ Welcome to the content-2024-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week13)
 - Yupu Chen -- [GalleryEverywhere](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week10%20Final)
+- Tamanna Jain -- [Stitchscape](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy.git)
 
 ## Week 12 Homework
 
