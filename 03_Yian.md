@@ -46,6 +46,12 @@ Recording with Json
 
 <img width="865" alt="Screenshot 2024-03-11 at 3 57 21 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/c1894118-7f3c-4447-96a0-ec90d93f352f">
 
+# Week 7
+
+# Week 8
+
+# Week 9
+
 # Final Proposal
 
 ### Swift Video Filters App
@@ -68,12 +74,6 @@ Key Features:
 Fashion oriented AR experience utilizing 3D scan and pose detection
 Rendering convincing AR experience with 3D reconstruction
 Fabric simulation reference - marvelous designer
-
-# Week 8
-
-# Week 9
-
-# Week 10
 
 # Week 11
 Research on coreML and MetalAPI
