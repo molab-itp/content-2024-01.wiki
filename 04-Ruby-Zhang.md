@@ -55,6 +55,9 @@
 
 ## Week10 & Week11
 
+- Meme coin dashboard: Using navigation view to enable dashboard of each individual coin.
+- Meme coin follower count data visualization: Using SwiftUI build-in graph (line graph) to visualize follower count change for the past 7 days. 
+
 <img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/fd728230-996e-4837-9db3-cd52a009b038">
 <img width="300" alt="截屏2024-03-25 15 24 55" src="https://github.com/molab-itp/content-2024-01/assets/142470034/55d6f70c-96f5-4578-9dcc-2370736fe81e">
 
