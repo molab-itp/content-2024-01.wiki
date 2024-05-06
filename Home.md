@@ -37,6 +37,7 @@ Welcome to the content-2024-01 wiki!
 - Jiaqi -- [P5 Viewer final proposal](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer/blob/main/README.md)
 - Ruby -- [Avala - Week10](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Week10)
 
+
 ## Week 09 Homework
 
 - multi [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/09_multi.md#homework-week09)
@@ -51,6 +52,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna -- [Final](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy.git)
 - Jiaqi -- [P5.js Viewer (firebase!)](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
 - Channing Yang -- [Week09](https://github.com/So-Called-Channing/molab-2024-01-Channing/tree/main/FinalProject)
+- Yian -- [Week09](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Week09)
 
 ## Week 08 Homework
 
