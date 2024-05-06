@@ -12,7 +12,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna Jain -- [Stitchscape](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy.git)
 - Jiaqi Yi -- [P5.js Viewer](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Final)
-- anya[study corner](https://github.com/zhuanya28/molab-2024-01-anya)
+- anya -- [study corner](https://github.com/zhuanya28/molab-2024-01-anya/tree/179648947902cc784bf19ad0d2eb553c72c2b8e7/StudyCorner)
 
 ## Week 12 Homework
 
