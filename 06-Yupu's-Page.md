@@ -65,3 +65,6 @@ Significant progress on the final project:
 1. The user now can choose pictures to hang onto their walls using AR technology.
 2. I modified the data model to make a better organization of the codes
 3. Tried to use raycast to locate the precise place in the world to put their work of art of their choice.
+
+## Week 13 Final Project
+Link to the repository of my final project, GalleryEverywhere, https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week10%20Final
