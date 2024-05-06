@@ -69,9 +69,17 @@ Fashion oriented AR experience utilizing 3D scan and pose detection
 Rendering convincing AR experience with 3D reconstruction
 Fabric simulation reference - marvelous designer
 
+# Week 8
+
+# Week 9
+
+# Week 10
+
 # Week 11
 Research on coreML and MetalAPI
 - [App with MetalAPI](https://youtu.be/qKjiq_r_DyI?si=3Iiy1t68D13hCzuh)
 - [Image segmentation](https://github.com/tucan9389/SemanticSegmentation-CoreML)
 - [Fast style transfer](https://github.com/lengstrom/fast-style-transfer?tab=readme-ov-file)
 - [Neural Network in metalAPI](https://developer.apple.com/videos/play/wwdc2023/10050/)
+
+# Week 12
