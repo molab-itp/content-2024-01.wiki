@@ -3,6 +3,7 @@ Welcome to the content-2024-01 wiki!
 ## Week 13 Homework
 
 - final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/13_workshop.md#homework-week13)
+- anya[study corner](https://github.com/zhuanya28/molab-2024-01-anya)
 
 **Week 13 Homework Links**
 
