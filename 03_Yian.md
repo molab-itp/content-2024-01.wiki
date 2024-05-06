@@ -61,7 +61,7 @@ Swift image loader and filter App
 
 
 # Week 9
-<img width="791" alt="Screenshot 2024-04-01 at 5 26 56 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/2206bc20-55b6-4e7a-8246-b3afc6a4d69e">
+<img width="303" alt="Screenshot 2024-05-06 at 3 16 13 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/7020a0c2-9f30-482b-8142-25863b999078">
 
 # Final Proposal
 
