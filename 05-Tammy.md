@@ -104,7 +104,8 @@ Final Proposal Feedback, Yian:
 - Finally, users can now log into the app, and their profile information is stored within a JSON file. This data is now restored every time you log in.
 - I am still unable to change photos of my 3D list thumbnails.
 
-# Finals Projects - Stitchscape
+# Final Project - Stitchscape
+
 1. Executive Summary
 - Objective: Introduce Stitchscape designed to revolutionize the fashion industry by enabling users to scan garments and visualize them on human bodies using AR technology. This solution aims to enhance the buying and merchandising process by providing a more interactive and accurate representation of clothing items.
 - Target Audience: Merchandisers, fashion designers, and retail buyers, with potential expansion to individual consumers interested in online shopping.
@@ -127,20 +128,20 @@ Final Proposal Feedback, Yian:
 This app not only meets the demand for innovative digital solutions in the fashion industry but also enhances the buying and selling process by offering high precision and interactive try-on experiences. It aligns with current technological trends and market demands, setting the stage for a transformative impact on how consumers and merchandisers interact with fashion products.
 9. Appendices
 - Technical Diagrams: 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/6d0aa828-b735-4bbf-85a2-eef63bc359a3" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/6d0aa828-b735-4bbf-85a2-eef63bc359a3" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7a34f99e-585b-4f3b-bd70-42656c3d8993" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7a34f99e-585b-4f3b-bd70-42656c3d8993" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/193c8d32-16ec-478d-a22a-112ce71aee11" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/193c8d32-16ec-478d-a22a-112ce71aee11" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/2a5fd0ed-cf51-44ce-b0ea-1d6a7a5de406" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/2a5fd0ed-cf51-44ce-b0ea-1d6a7a5de406" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/24ffc8cc-23c5-4934-af11-9eb7ff770561" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/24ffc8cc-23c5-4934-af11-9eb7ff770561" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7d780d21-ea92-4b30-ab23-54fd4ca607c6" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7d780d21-ea92-4b30-ab23-54fd4ca607c6" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/1b6dec74-956d-4c9d-ad66-74785f3693e5" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/1b6dec74-956d-4c9d-ad66-74785f3693e5" width="250"/>
 
-<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7c099c8a-0ae2-42a8-9155-3e69e445904e" width="300"/>
+<img src="https://github.com/molab-itp/content-2024-01/assets/144267981/7c099c8a-0ae2-42a8-9155-3e69e445904e" width="250"/>
 
 
