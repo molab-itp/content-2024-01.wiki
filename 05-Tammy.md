@@ -127,6 +127,7 @@ Final Proposal Feedback, Yian:
 5. Conclusion
 This app not only meets the demand for innovative digital solutions in the fashion industry but also enhances the buying and selling process by offering high precision and interactive try-on experiences. It aligns with current technological trends and market demands, setting the stage for a transformative impact on how consumers and merchandisers interact with fashion products.
 9. Appendices
+- (Figma File)[https://www.figma.com/file/nvWKbNtVs2Fre54sBXujHg/Untitled?type=design&node-id=0%3A1&mode=design&t=aretFveN7g902Gzk-1]
 - Technical Diagrams: 
 <img src="https://github.com/molab-itp/content-2024-01/assets/144267981/6d0aa828-b735-4bbf-85a2-eef63bc359a3" width="250"/>
 
