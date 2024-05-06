@@ -3,7 +3,7 @@ Welcome to the content-2024-01 wiki!
 ## Week 13 Homework
 
 - final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/13_workshop.md#homework-week13)
-- anya[study corner](https://github.com/zhuanya28/molab-2024-01-anya)
+
 
 **Week 13 Homework Links**
 
@@ -12,6 +12,7 @@ Welcome to the content-2024-01 wiki!
 - Tamanna Jain -- [Stitchscape](https://github.com/TammyJain1998/-TammyJain1998-molab-2024-01-Tammy.git)
 - Jiaqi Yi -- [P5.js Viewer](https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer)
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Final)
+- anya[study corner](https://github.com/zhuanya28/molab-2024-01-anya)
 
 ## Week 12 Homework
 
