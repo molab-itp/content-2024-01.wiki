@@ -47,10 +47,16 @@ Recording with Json
 <img width="865" alt="Screenshot 2024-03-11 at 3 57 21 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/c1894118-7f3c-4447-96a0-ec90d93f352f">
 
 # Week 7
+[shaders](https://thebookofshaders.com)
+Swift image loader and filter App
+<img width="865" alt="Screenshot 2024-03-25 at 3 47 58 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/622e2ee8-953e-483f-a087-a137446fcbe5">
+
 
 # Week 8
+3D work within swiftUI
 
 # Week 9
+<img width="791" alt="Screenshot 2024-04-01 at 5 26 56 PM" src="https://github.com/molab-itp/content-2024-01/assets/149705902/2206bc20-55b6-4e7a-8246-b3afc6a4d69e">
 
 # Final Proposal
 
