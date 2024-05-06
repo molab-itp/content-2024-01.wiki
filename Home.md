@@ -14,6 +14,8 @@ Welcome to the content-2024-01 wiki!
 - Ruby -- [Avala](https://github.com/RubyQianru/molab-2024-01-RubyZhang/tree/main/Avala_Final)
 - anya -- [study corner](https://github.com/zhuanya28/molab-2024-01-anya/tree/179648947902cc784bf19ad0d2eb553c72c2b8e7/StudyCorner)
 - Zhiyang -- [homework repo](https://github.com/JimmyXwtx/molab-2024-01-Zhiyang/tree/main/week13-14)
+- Yian -- [MSL](https://github.com/yian6622/molab-2024-01-Yian/tree/main/Final)
+
 ## Week 12 Homework
 
 - final [details](https://github.com/molab-itp/content-2024-01/blob/main/weeks/12_workshop.md#homework-week12)
