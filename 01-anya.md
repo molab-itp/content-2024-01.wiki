@@ -1,5 +1,16 @@
 # finalproject
 
+## final final
+This week I have successfully connected the Spotify API. It was very painful. Also added the reminders page, made some design changes. 
+One of the difficulties about the spotify API connection was figuring out the Info.plist. Problem was: Spotify doesn't have a comprehensive documentation for SwiftUI. It does have some of it, however the rest is somewhat scarce. However I was able to figure it out! Moreover, I added the calculation of the background to the design.
+
+The shuffle button on the timer still works.
+
+
+things to improve:
+- the pausing is a bit broken at the moment.  
+- add storage for the reminders. 
+
 ## update on the final
 This week I have successfully figured out the timer & connected the Unsplash API. Now I have images that shuffle. 
 Next steps are:
