@@ -7,6 +7,7 @@ Welcome to the content-2024-01 wiki!
 **Week 13 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2024-01-nickname/week13)
+- Yupu Chen -- [GalleryEverywhere](https://github.com/Yupu-Chen/molab-2024-01-Yupu/tree/main/Week10%20Final)
 
 ## Week 12 Homework
 
