@@ -73,3 +73,9 @@ Fifth attempt at implementing "Save Animation".
 Weeks 09-10: Develop the "Pistagram" backend.
 Weeks 11-12: Continue efforts to implement "Save Animation".
 Weeks 13-14: General adjustments and optimizations.
+
+## Final Presentation:
+https://docs.google.com/presentation/d/1EwK6S43jWOqxvw5UGrjE_M3jAmH6pg7le1zOVIfBqGM/edit?usp=sharing
+
+## Final Version(P5.js Viewer 1.00):
+https://github.com/Typemaster32/molab-2024-01-Jiaqi_Yi-P5.js-Viewer
